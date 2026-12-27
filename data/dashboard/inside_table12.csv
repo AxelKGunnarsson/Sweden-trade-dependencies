@@ -1,0 +1,13 @@
+input,product,status,china,us,pct_2021,pct_2025,checks,replaceable,risk_country
+Metal magnets,Electric trucks,Exposed,87.93098989556866,2.965394815934614,85.60169773357566,90.89874501341914,Confirmed,Not possible today,China
+Cortisone and similar,Cortisone medicines,Exposed,75.35465523354466,14.721589551787575,58.28483700888701,90.07624478533224,Confirmed,Hard,China
+Metal magnets,Circulation pumps,Exposed,85.10830799977798,3.701127035700915,91.32051223659094,88.81216207926212,Confirmed,Not possible today,China
+Metal magnets,Heat pumps,Exposed,86.72104850554479,1.3872488261075773,90.55627325147042,88.10872101484733,Not confirmed,Not possible today,China
+"Forged bars, other steel",Gears and gearboxes,Exposed,86.17388744793071,0.4144952645170936,57.48920303665759,86.58838271244777,Weak evidence,Possible,China
+Metal magnets,Vehicle traction motors,Exposed,84.26720948425614,0.6277797265203365,74.77651093286532,84.89527258707083,Confirmed,Not possible today,China
+"Magnesium, alloyed",Alloyed aluminium sheets,Exposed,78.4142568060381,0.1135818280753722,63.087955159462645,78.52783863411341,Confirmed,Not possible today,China
+Lithium-ion batteries,Electric trucks,Exposed,73.31949357407447,2.7482460312787187,33.06651241140948,76.06777200688087,Confirmed,Not possible today,China
+Manganese metal,Stainless steel,Exposed,72.94362624805035,0.2712360051752036,85.44159994828345,73.21486225322555,Confirmed,Not possible today,China
+"Magnesium, pure",Alloyed aluminium sheets,Exposed,69.55016263491761,0.0101223131228961,62.10895298758443,69.85921772002467,Confirmed,Not possible today,China
+Printed circuits,Heat pumps,Exposed,64.54415968965671,2.688159883736881,68.14966994131561,67.23261358216354,Not confirmed,Hard,China
+Jet engine parts,Jet engines,New,1.885781274534144,55.37582580240759,37.60856390397724,57.2621797960024,Not confirmed,Hard,United States

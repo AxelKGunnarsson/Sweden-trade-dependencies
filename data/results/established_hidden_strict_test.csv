@@ -1,0 +1,44 @@
+﻿cn8,name,total_2025,strict_2025,passes_strict_test,on_final_list,reason_left_out
+28332700,Barium sulphate,71.7,40.9,False,False,"Falls below 50% in the strict test: 41% instead of 72%, mainly from correcting IT's supply"
+28499030,Tungsten carbide,85.5,2.1,False,False,"In my judgement the estimate is unreliable: almost all of the 85% comes through Austria from Luxembourg, whose own recorded imports are only EUR 0.1 million; Austrian production (Sandvik) is another reason for caution"
+29035100,Refrigerant HFO-1234yf,85.1,67.5,True,True,
+29143900,Aromatic ketones,53.9,53.9,True,True,
+29181400,Citric acid,57.3,36.0,False,False,"Falls below 50% in the strict test: 36% instead of 57%, mainly from correcting AT's supply"
+29362400,Vitamin B5,64.9,64.9,True,True,
+29362800,Vitamin E,65.7,65.7,True,True,
+30065000,First-aid kits,66.9,66.7,True,True,
+72028000,Ferrotungsten,50.9,50.9,True,True,
+73261100,Grinding balls for mills,61.3,21.6,False,False,"Falls below 50% in the strict test: 22% instead of 61%, mainly from correcting IT's supply"
+76061130,Aluminium composite panels,84.2,80.2,True,False,In my judgement a building material that other materials can replace
+84142020,Bicycle pumps,66.1,66.1,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+84142080,Hand or foot air pumps,72.8,72.7,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+84592900,Drilling machines for metal,63.7,63.7,True,False,In my judgement a simple tool or instrument that is easy to replace
+84659120,Circular saws for wood,52.7,52.7,True,False,In my judgement a simple tool or instrument that is easy to replace
+84713000,Laptops,86.9,85.1,True,True,
+85051110,Rare earth magnets,80.4,80.4,True,True,
+85051910,Ferrite magnets,74.5,74.5,True,True,
+85061011,Alkaline batteries,60.8,60.8,True,True,
+85075000,Nickel-metal hydride batteries,63.4,62.3,True,True,
+85151100,Soldering irons,60.6,60.6,True,False,In my judgement a simple tool or instrument that is easy to replace
+85177100,Antennas,63.9,63.2,True,True,
+85177900,Phone and network parts,58.7,58.7,True,True,
+85189000,Parts of microphones and loudspeakers,60.5,59.9,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+85241100,Flat display modules,72.2,72.2,True,True,
+85271900,"Radio receivers, battery-powered",93.1,91.0,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+85279100,Radio receivers with sound recorder,66.5,66.5,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+85279900,"Radio receivers, other",74.8,74.4,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+85285210,"Computer monitors, main type",77.4,77.4,True,True,
+85285299,"Computer monitors, other",78.4,77.3,True,True,
+85340019,Printed circuits,71.6,70.9,True,True,
+85414300,Solar panels,96.8,95.9,True,True,
+88062110,Drones (88062110),74.2,74.2,True,True,
+88062210,Drones (88062210),83.8,82.7,True,True,
+90039000,Parts of spectacle frames,62.4,62.4,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+90051000,Binoculars,54.8,17.6,False,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+90153090,Levelling instruments,67.7,61.4,True,False,In my judgement a simple tool or instrument that is easy to replace
+90172010,Drawing instruments,78.9,76.9,True,False,In my judgement a simple tool or instrument that is easy to replace
+94032020,Metal beds (not hospital beds),80.9,73.7,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+94054940,Electric lighting fittings,73.3,71.2,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+95045000,Video game consoles,80.3,79.0,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+96200091,"Monopods, bipods and tripods",77.6,77.6,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"
+96200099,"Monopods, bipods and tripods, other",73.4,66.5,True,False,"In my judgement mainly a consumer good; a shortage would not seriously hurt industry, health or defence"

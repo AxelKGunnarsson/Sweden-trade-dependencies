@@ -1,0 +1,8 @@
+data/raw/
+*.duckdb
+*.duckdb.wal
+data/geodep_M_hs22.csv
+data/reference/aipnet/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
